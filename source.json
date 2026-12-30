@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.2.1",
+          "buildVersion": "12",
+          "date": "2026-12-30T04:57:53Z",
+          "size": 2084854,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.2.1/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Apple Music-inspired redesign (crimson-pink accent, OLED black canvas, floating frosted-glass mini player, blurred artwork Now Playing backdrop), Autoplay queue continuation, optional Compact (AAC) cache compression, and No playable source / retry error fix. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.0",
           "buildVersion": "11",
           "date": "2026-12-30T04:49:33Z",
