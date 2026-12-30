@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.2.6",
+          "buildVersion": "17",
+          "date": "2026-12-30T05:30:39Z",
+          "size": 2144568,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.2.6/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Adds AVURLAsset MIME-type override hints and magic-byte local download fallback for -11828 / OSStatus -12847 stream format errors (with detailed HTTP/Content-Type diagnostics if non-audio). Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.5",
           "buildVersion": "16",
           "date": "2026-12-30T05:23:21Z",
