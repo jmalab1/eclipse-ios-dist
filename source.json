@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.13",
+          "buildVersion": "45",
+          "date": "2026-12-30",
+          "localizedDescription": "Fixed List row buttons (including Appearance skins and Home Layout options) inheriting theme accent color by applying plain button style while keeping full-row tap targets.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.13/EclipseClient-unsigned.ipa",
+          "size": 3074590,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.12",
           "buildVersion": "44",
           "date": "2026-12-30",
