@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.3.4",
+          "buildVersion": "25",
+          "date": "2026-12-30",
+          "localizedDescription": "Added switchable Spotify-style Home layout (default) with ambient accent header glow, avatar + All/Music/Cached/Playlists filter pills, and a 2-column quick-access grid. Switch anytime in Settings \u2192 Appearance \u2192 Home Layout. Live Apple Music Catalogs (Top Songs, Top Albums, Top Playlists) now appear on Home in both layouts.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.4/EclipseClient-unsigned.ipa",
+          "size": 2433709,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.3",
           "buildVersion": "24",
           "date": "2026-12-30",
@@ -186,11 +195,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.3",
+      "version": "0.3.4",
       "versionDate": "2026-12-30",
-      "versionDescription": "Added live Apple Music Catalogs browser in Search with storefront Top Songs (ranked), Top Albums, Top Playlists, and live genre filter chips.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.3/EclipseClient-unsigned.ipa",
-      "size": 2328676
+      "versionDescription": "Added switchable Spotify-style Home layout (default) with ambient accent header glow, avatar + All/Music/Cached/Playlists filter pills, and a 2-column quick-access grid. Switch anytime in Settings \u2192 Appearance \u2192 Home Layout. Live Apple Music Catalogs (Top Songs, Top Albums, Top Playlists) now appear on Home in both layouts.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.4/EclipseClient-unsigned.ipa",
+      "size": 2433709
     }
   ],
   "news": []
