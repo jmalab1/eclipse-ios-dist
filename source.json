@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "date": "2026-12-30T04:30:24Z",
+          "size": 1760645,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.1.7/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Fixes Play All & Shuffle button visibility and tap handling, prefers AVPlayer-compatible audio codecs over WebM/Opus, adds automatic playback retries with addon fallback and self-healing cache cleanup, and shows detailed playback errors. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.5",
           "buildVersion": "6",
           "date": "2026-12-30T04:19:26Z",
