@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.3.5",
+          "buildVersion": "26",
+          "date": "2026-12-30",
+          "localizedDescription": "Parallel addon search (12s timeout + 1 retry) so slow addons never block results, removed user-visible third-party catalog branding, added mini-player bottom scroll clearance across every remaining List screen, fixed single-song TrackMenu strobing while playing, and added Save Album to Playlist from both songs and albums.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.5/EclipseClient-unsigned.ipa",
+          "size": 2463516,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.4",
           "buildVersion": "25",
           "date": "2026-12-30",
@@ -195,11 +204,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.4",
+      "version": "0.3.5",
       "versionDate": "2026-12-30",
-      "versionDescription": "Added switchable Spotify-style Home layout (default) with ambient accent header glow, avatar + All/Music/Cached/Playlists filter pills, and a 2-column quick-access grid. Switch anytime in Settings \u2192 Appearance \u2192 Home Layout. Live Apple Music Catalogs (Top Songs, Top Albums, Top Playlists) now appear on Home in both layouts.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.4/EclipseClient-unsigned.ipa",
-      "size": 2433709
+      "versionDescription": "Parallel addon search (12s timeout + 1 retry) so slow addons never block results, removed user-visible third-party catalog branding, added mini-player bottom scroll clearance across every remaining List screen, fixed single-song TrackMenu strobing while playing, and added Save Album to Playlist from both songs and albums.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.5/EclipseClient-unsigned.ipa",
+      "size": 2463516
     }
   ],
   "news": []
