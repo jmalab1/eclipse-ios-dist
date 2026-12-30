@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.1.5",
+          "buildVersion": "6",
+          "date": "2026-12-30T04:19:26Z",
+          "size": 1746937,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.1.5/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Adds an offline Cached playlist on Home and Playlists, Play All / Shuffle inside Cached, an inline offline banner on Home when offline, and a toggle to turn music caching off. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.4",
           "buildVersion": "5",
           "date": "2026-12-30T04:10:39Z",
