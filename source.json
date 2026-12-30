@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.4",
+          "buildVersion": "36",
+          "date": "2026-12-30",
+          "localizedDescription": "Reverted X-Client-Platform back to ios (keeping iOS Safari User-Agent) to resolve 403 Unavailable from addon access tokens. Tightened vertical spacing and section gaps on the Settings page.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.4/EclipseClient-unsigned.ipa",
+          "size": 2998804,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.3",
           "buildVersion": "35",
           "date": "2026-12-30",
