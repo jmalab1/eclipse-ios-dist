@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.11",
+          "buildVersion": "43",
+          "date": "2026-12-30",
+          "localizedDescription": "Performance improvements: O(1) audio cache lookups, ImageIO artwork downsampling with memory cost limit and request deduplication, downsampled blurred backdrop and scoped word-synced lyrics animation, background debounced persistence, parallel offline downloads, precompiled regexes, and reused JSON decoders.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.11/EclipseClient-unsigned.ipa",
+          "size": 3054034,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.10",
           "buildVersion": "42",
           "date": "2026-12-30",
