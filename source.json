@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.5",
+          "buildVersion": "37",
+          "date": "2026-12-30",
+          "localizedDescription": "Added Debug Mode toggle (Settings \u2192 Help & About \u2192 Diagnostics & Logs) and one-tap Copy Full Debug Report. All non-2xx API and addon errors now record HTTP status, headers, and response body with tokens redacted.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.5/EclipseClient-unsigned.ipa",
+          "size": 3011390,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.4",
           "buildVersion": "36",
           "date": "2026-12-30",
