@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.3.2",
+          "buildVersion": "23",
+          "date": "2026-12-30",
+          "localizedDescription": "Fixed AVPlayer startup stalls on progressive remote streams: disabled automaticallyWaitsToMinimizeStalling, turned off AVURLAssetPreferPreciseDurationAndTimingKey for remote streams, triggered playImmediately(atRate: 1.0) on load and readyToPlay, and tightened the watchdog (4s nudge, 8s auto-reload) across both cached and streaming playback.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.2/EclipseClient-unsigned.ipa",
+          "size": 2255719,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.1",
           "buildVersion": "22",
           "date": "2026-12-30",
@@ -168,11 +177,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.1",
+      "version": "0.3.2",
       "versionDate": "2026-12-30",
-      "versionDescription": "Fixed Settings lists so all options scroll clear of the floating mini player. Fixed stalled/silent playback: pressing Play on a restored queue now loads the track, tapping a failed track reloads it, buffering state stays visible until audio plays, stall/failure recovery observers added, and a 16-second startup watchdog auto-retries.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.1/EclipseClient-unsigned.ipa",
-      "size": 2255762
+      "versionDescription": "Fixed AVPlayer startup stalls on progressive remote streams: disabled automaticallyWaitsToMinimizeStalling, turned off AVURLAssetPreferPreciseDurationAndTimingKey for remote streams, triggered playImmediately(atRate: 1.0) on load and readyToPlay, and tightened the watchdog (4s nudge, 8s auto-reload) across both cached and streaming playback.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.2/EclipseClient-unsigned.ipa",
+      "size": 2255719
     }
   ],
   "news": []
