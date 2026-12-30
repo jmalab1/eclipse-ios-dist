@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.7",
+          "buildVersion": "39",
+          "date": "2026-12-30",
+          "localizedDescription": "Fixed HTTP 403 Unavailable on addon access tokens by sending an app User-Agent (EclipseClient-iOS/0.5.7) instead of a browser User-Agent, while keeping X-Client-Platform: ios.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.7/EclipseClient-unsigned.ipa",
+          "size": 3011561,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.5",
           "buildVersion": "37",
           "date": "2026-12-30",
