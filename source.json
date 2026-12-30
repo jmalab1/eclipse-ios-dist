@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.9",
+          "buildVersion": "41",
+          "date": "2026-12-30",
+          "localizedDescription": "Changed tab pages (Search, Settings, Library, Playlists) to compact inline navigation titles and removed extra top content margin on Settings, eliminating the oversized top padding.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.9/EclipseClient-unsigned.ipa",
+          "size": 3018940,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.8",
           "buildVersion": "40",
           "date": "2026-12-30",
