@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.3.6",
+          "buildVersion": "27",
+          "date": "2026-12-30",
+          "localizedDescription": "Added in-app SideStore update checker: silently checks on launch with a dismissible update banner, plus Settings \u2192 Help & About \u2192 Updates with Check for Updates, release notes, Install in SideStore, direct IPA download, and Open Source in SideStore.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.6/EclipseClient-unsigned.ipa",
+          "size": 2519352,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.5",
           "buildVersion": "26",
           "date": "2026-12-30",
@@ -204,11 +213,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.5",
+      "version": "0.3.6",
       "versionDate": "2026-12-30",
-      "versionDescription": "Parallel addon search (12s timeout + 1 retry) so slow addons never block results, removed user-visible third-party catalog branding, added mini-player bottom scroll clearance across every remaining List screen, fixed single-song TrackMenu strobing while playing, and added Save Album to Playlist from both songs and albums.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.5/EclipseClient-unsigned.ipa",
-      "size": 2463516
+      "versionDescription": "Added in-app SideStore update checker: silently checks on launch with a dismissible update banner, plus Settings \u2192 Help & About \u2192 Updates with Check for Updates, release notes, Install in SideStore, direct IPA download, and Open Source in SideStore.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.6/EclipseClient-unsigned.ipa",
+      "size": 2519352
     }
   ],
   "news": []
