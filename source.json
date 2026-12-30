@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-30T03:30:00Z",
+          "size": 1295050,
+          "downloadURL": "https://github.com/jmalab1/eclipse-ios-dist/releases/download/v0.1.1/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Adds the app icon (home screen + Settings). Same features as 0.1.0: Sign in, Home feed, Search, Library, Playlists, Addons, Playback Order, Now Playing. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-30T02:55:00Z",
