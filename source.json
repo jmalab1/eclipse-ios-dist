@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.3.7",
+          "buildVersion": "28",
+          "date": "2026-12-30",
+          "localizedDescription": "Added Go to Album in Now Playing (top-right menu and tappable album subtitle). Fixed menu strobing across the entire app by isolating high-frequency playback time updates into PlaybackClock.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.7/EclipseClient-unsigned.ipa",
+          "size": 2529987,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.6",
           "buildVersion": "27",
           "date": "2026-12-30",
@@ -213,11 +222,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.6",
+      "version": "0.3.7",
       "versionDate": "2026-12-30",
-      "versionDescription": "Added in-app SideStore update checker: silently checks on launch with a dismissible update banner, plus Settings \u2192 Help & About \u2192 Updates with Check for Updates, release notes, Install in SideStore, direct IPA download, and Open Source in SideStore.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.6/EclipseClient-unsigned.ipa",
-      "size": 2519352
+      "versionDescription": "Added Go to Album in Now Playing (top-right menu and tappable album subtitle). Fixed menu strobing across the entire app by isolating high-frequency playback time updates into PlaybackClock.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.7/EclipseClient-unsigned.ipa",
+      "size": 2529987
     }
   ],
   "news": []
