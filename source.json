@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.2.2",
+          "buildVersion": "13",
+          "date": "2026-12-30T05:03:26Z",
+          "size": 2087463,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.2.2/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Fixes Now Playing screen horizontal clipping caused by the unclipped blurred artwork background, and refines spacing so all controls fit cleanly on screen. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.1",
           "buildVersion": "12",
           "date": "2026-12-30T04:57:53Z",
