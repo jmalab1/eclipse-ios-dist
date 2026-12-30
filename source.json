@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.4.0",
+          "buildVersion": "31",
+          "date": "2026-12-30",
+          "localizedDescription": "Switched mini player to a permanent VStack layout below each tab's NavigationStack so lists, scroll views, and bottom action bars (including playlist bulk Remove) can never render behind it.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.4.0/EclipseClient-unsigned.ipa",
+          "size": 2598853,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.9",
           "buildVersion": "30",
           "date": "2026-12-30",
@@ -240,11 +249,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.9",
+      "version": "0.4.0",
       "versionDate": "2026-12-30",
-      "versionDescription": "Tapping the currently playing song while minimized now reopens Now Playing without restarting. Added bulk Select / Select All / Remove for playlists and Favorites. Added persisted Recent Searches pill bar in Search.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.9/EclipseClient-unsigned.ipa",
-      "size": 2590131
+      "versionDescription": "Switched mini player to a permanent VStack layout below each tab's NavigationStack so lists, scroll views, and bottom action bars (including playlist bulk Remove) can never render behind it.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.4.0/EclipseClient-unsigned.ipa",
+      "size": 2598853
     }
   ],
   "news": []
