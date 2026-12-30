@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.3.0",
+          "buildVersion": "21",
+          "date": "2026-12-30",
+          "localizedDescription": "Redesigned Settings into Personalize, Listening, and More with dedicated sub-pages: Account, Appearance (accent skins, OLED black, Home layout), Player & Lyrics (backdrop blur, mini-player time, word-by-word toggle, lyrics text size), Playback (crossfade slider, autoplay, region), Music Sources, Downloads & Storage (retention, Wi-Fi toggles, cache clearing), Integrations, Privacy, and Help & About with live Diagnostics & Logs.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.0/EclipseClient-unsigned.ipa",
+          "size": 2242791,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.9",
           "buildVersion": "20",
           "date": "2026-12-30",
@@ -150,11 +159,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.9",
+      "version": "0.3.0",
       "versionDate": "2026-12-30",
-      "versionDescription": "Purple theme redesign across the app, loading spinners & duplicate-tap guards on Play and Shuffle buttons, and an active Shuffle pill highlight in Now Playing.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.2.9/EclipseClient-unsigned.ipa",
-      "size": 2184146
+      "versionDescription": "Redesigned Settings into Personalize, Listening, and More with dedicated sub-pages: Account, Appearance (accent skins, OLED black, Home layout), Player & Lyrics (backdrop blur, mini-player time, word-by-word toggle, lyrics text size), Playback (crossfade slider, autoplay, region), Music Sources, Downloads & Storage (retention, Wi-Fi toggles, cache clearing), Integrations, Privacy, and Help & About with live Diagnostics & Logs.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.0/EclipseClient-unsigned.ipa",
+      "size": 2242791
     }
   ],
   "news": []
