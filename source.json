@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-30T04:10:39Z",
+          "size": 1699715,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.1.4/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Adds 30-day local music caching with a Music Cache page under Settings to inspect cached tracks, change auto-delete retention (default 30 days without playback), play from cache, or delete manually. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.3",
           "buildVersion": "4",
           "date": "2026-12-30T04:02:28Z",
