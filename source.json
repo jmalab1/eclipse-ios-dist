@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.12",
+          "buildVersion": "44",
+          "date": "2026-12-30",
+          "localizedDescription": "Neutral white text for navigation bar buttons, Settings labels/pickers, and shorthand buttons; moved Cached Music to the bottom of Home layouts; added a rewind/previous track button to the mini player.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.12/EclipseClient-unsigned.ipa",
+          "size": 3063435,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.11",
           "buildVersion": "43",
           "date": "2026-12-30",
