@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.1.9",
+          "buildVersion": "10",
+          "date": "2026-12-30T04:39:04Z",
+          "size": 1919174,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.1.9/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Adds time-synced LRCLIB lyrics with offline caching and tap-to-seek in Now Playing, working Album & Station detail pages on Home, and elapsed/total time in the minimized player. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.7",
           "buildVersion": "8",
           "date": "2026-12-30T04:30:24Z",
