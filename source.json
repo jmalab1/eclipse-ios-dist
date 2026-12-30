@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.10",
+          "buildVersion": "42",
+          "date": "2026-12-30",
+          "localizedDescription": "Changed button labels, action rows, current-track titles, and other body text from theme accent color to neutral primary text for better readability.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.10/EclipseClient-unsigned.ipa",
+          "size": 3020028,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.9",
           "buildVersion": "41",
           "date": "2026-12-30",
