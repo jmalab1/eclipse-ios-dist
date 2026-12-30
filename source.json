@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.3",
+          "buildVersion": "35",
+          "date": "2026-12-30",
+          "localizedDescription": "Fixed addon access 503 cooldown lockouts (reduced from 60s to 8s, added in-flight token request deduplication, skipped cooldown on canceled requests, cleared cooldown on explicit Play, and showed the real underlying error). Updated outgoing HTTP headers to identify as iOS Safari browser (X-Client-Platform: web).",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.3/EclipseClient-unsigned.ipa",
+          "size": 2997868,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.2",
           "buildVersion": "34",
           "date": "2026-12-30",
