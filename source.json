@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.8",
+          "buildVersion": "40",
+          "date": "2026-12-30",
+          "localizedDescription": "Switched to the Eclipse web player identity: iPhone Safari User-Agent, X-Client-Platform: web, and browser metadata headers (Accept-Language, Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site) so addon access token requests are accepted by the API.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.8/EclipseClient-unsigned.ipa",
+          "size": 3011901,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.7",
           "buildVersion": "39",
           "date": "2026-12-30",
