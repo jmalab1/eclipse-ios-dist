@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.2.4",
+          "buildVersion": "15",
+          "date": "2026-12-30T05:18:11Z",
+          "size": 2136902,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.2.4/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Adds Apple Music-style word-by-word synced lyrics (with Enhanced LRC support), fixes PlaylistDetailView Play/Shuffle button visibility, adds Settings Autoplay toggle, Catalog Region picker, Artwork & Lyrics cache clearing, offline avatar caching, build number display, and Copy buttons + text selection on error messages. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2.2",
           "buildVersion": "13",
           "date": "2026-12-30T05:03:26Z",
