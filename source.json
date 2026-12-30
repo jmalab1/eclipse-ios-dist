@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.3.9",
+          "buildVersion": "30",
+          "date": "2026-12-30",
+          "localizedDescription": "Tapping the currently playing song while minimized now reopens Now Playing without restarting. Added bulk Select / Select All / Remove for playlists and Favorites. Added persisted Recent Searches pill bar in Search.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.9/EclipseClient-unsigned.ipa",
+          "size": 2590131,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.8",
           "buildVersion": "29",
           "date": "2026-12-30",
@@ -231,11 +240,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.8",
+      "version": "0.3.9",
       "versionDate": "2026-12-30",
-      "versionDescription": "Fixed Now Playing menu strobing by moving PlaybackClock into MiniPlayerBar leaf views. Added Add to Playlist and Favorites actions to Now Playing, plus Save to Playlist toolbar buttons on Catalog Playlist, Station, Artist, and Cached Music views.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.8/EclipseClient-unsigned.ipa",
-      "size": 2549780
+      "versionDescription": "Tapping the currently playing song while minimized now reopens Now Playing without restarting. Added bulk Select / Select All / Remove for playlists and Favorites. Added persisted Recent Searches pill bar in Search.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.9/EclipseClient-unsigned.ipa",
+      "size": 2590131
     }
   ],
   "news": []
