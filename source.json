@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.0",
+          "buildVersion": "32",
+          "date": "2026-12-30",
+          "localizedDescription": "Added crossfade, sleep timer, AirPlay/output picker, Wi-Fi only caching & cellular streaming warning, manual Download for Offline (track/album/playlist), playlist sorting & search filter, local music file import, playback speed control, artwork swipe-to-skip, in-player volume slider, swipe-to-queue, share links, haptics, Listening Stats, Smart Playlists (Recently Played, Most Played, Offline Ready), and Previously Played in Up Next.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.0/EclipseClient-unsigned.ipa",
+          "size": 2772548,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4.0",
           "buildVersion": "31",
           "date": "2026-12-30",
