@@ -15,7 +15,7 @@
       "bundleIdentifier": "com.jmalab.eclipseclient",
       "developerName": "jmalab1",
       "subtitle": "Unofficial personal Eclipse Music client",
-      "localizedDescription": "An independent SwiftUI front end for Eclipse Music built for personal use on iPhone.\n\n• Sign in with your own Eclipse account (email/password, Google or Discord)\n• Home feed, search, Library, Favorites and playlists\n• Install and manage Eclipse addons, set playback order\n• Clear streams and addon FairPlay HLS playback\n\nThe app contains no bundled music sources and no Apple Music personal-account integration. You must supply your own Eclipse account and addons. Not affiliated with or endorsed by Eclipse.",
+      "localizedDescription": "An independent SwiftUI front end for Eclipse Music built for personal use on iPhone.\n\n\u2022 Sign in with your own Eclipse account (email/password, Google or Discord)\n\u2022 Home feed, search, Library, Favorites and playlists\n\u2022 Install and manage Eclipse addons, set playback order\n\u2022 Clear streams and addon FairPlay HLS playback\n\nThe app contains no bundled music sources and no Apple Music personal-account integration. You must supply your own Eclipse account and addons. Not affiliated with or endorsed by Eclipse.",
       "iconURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/icon.png",
       "tintColor": "8B5CF6",
       "category": "music",
@@ -23,6 +23,15 @@
         "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/screenshot.png"
       ],
       "versions": [
+        {
+          "version": "0.2.9",
+          "buildVersion": "20",
+          "date": "2026-12-30",
+          "localizedDescription": "Purple theme redesign across the app, loading spinners & duplicate-tap guards on Play and Shuffle buttons, and an active Shuffle pill highlight in Now Playing.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.2.9/EclipseClient-unsigned.ipa",
+          "size": 2184146,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.2.6",
           "buildVersion": "17",
@@ -140,7 +149,12 @@
           "localizedDescription": "First build. Sign in, Home feed, Search, Library, Playlists, Addons, Playback Order, Now Playing. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
           "minOSVersion": "17.0"
         }
-      ]
+      ],
+      "version": "0.2.9",
+      "versionDate": "2026-12-30",
+      "versionDescription": "Purple theme redesign across the app, loading spinners & duplicate-tap guards on Play and Shuffle buttons, and an active Shuffle pill highlight in Now Playing.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.2.9/EclipseClient-unsigned.ipa",
+      "size": 2184146
     }
   ],
   "news": []
