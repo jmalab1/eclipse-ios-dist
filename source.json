@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.3.1",
+          "buildVersion": "22",
+          "date": "2026-12-30",
+          "localizedDescription": "Fixed Settings lists so all options scroll clear of the floating mini player. Fixed stalled/silent playback: pressing Play on a restored queue now loads the track, tapping a failed track reloads it, buffering state stays visible until audio plays, stall/failure recovery observers added, and a 16-second startup watchdog auto-retries.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.1/EclipseClient-unsigned.ipa",
+          "size": 2255762,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3.0",
           "buildVersion": "21",
           "date": "2026-12-30",
@@ -159,11 +168,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.0",
+      "version": "0.3.1",
       "versionDate": "2026-12-30",
-      "versionDescription": "Redesigned Settings into Personalize, Listening, and More with dedicated sub-pages: Account, Appearance (accent skins, OLED black, Home layout), Player & Lyrics (backdrop blur, mini-player time, word-by-word toggle, lyrics text size), Playback (crossfade slider, autoplay, region), Music Sources, Downloads & Storage (retention, Wi-Fi toggles, cache clearing), Integrations, Privacy, and Help & About with live Diagnostics & Logs.",
-      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.0/EclipseClient-unsigned.ipa",
-      "size": 2242791
+      "versionDescription": "Fixed Settings lists so all options scroll clear of the floating mini player. Fixed stalled/silent playback: pressing Play on a restored queue now loads the track, tapping a failed track reloads it, buffering state stays visible until audio plays, stall/failure recovery observers added, and a 16-second startup watchdog auto-retries.",
+      "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.3.1/EclipseClient-unsigned.ipa",
+      "size": 2255762
     }
   ],
   "news": []
