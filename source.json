@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.2.0",
+          "buildVersion": "11",
+          "date": "2026-12-30T04:49:33Z",
+          "size": 2063067,
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.2.0/EclipseClient-unsigned.ipa",
+          "localizedDescription": "Adds Artist & editorial Playlist detail pages, multi-type Search (Artists, Albums, Playlists, Songs), offline artwork & Home/Library metadata caching, queue drag-to-reorder & persistence across launches, Lock Screen / CarPlay Shuffle & Repeat controls, and unified Eclipse branding. Unsigned IPA for SideStore on-device signing; requires iOS 17 or later.",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.9",
           "buildVersion": "10",
           "date": "2026-12-30T04:39:04Z",
