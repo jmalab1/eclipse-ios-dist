@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.21",
+          "buildVersion": "53",
+          "date": "2026-12-31",
+          "localizedDescription": "Fixed Repeat One playback restart race condition and canceled prefetch when Repeat One is active, loaded live cover artwork for Search genre cards, floated the mini player and tab bar with dynamic bottom scroll clearance so content flows behind them without blocking the end of a scroll, and applied the unified dynamic ambient background across every screen.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.21/EclipseClient-unsigned.ipa",
+          "size": 3293101,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.20",
           "buildVersion": "52",
           "date": "2026-12-31",
