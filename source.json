@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.23",
+          "buildVersion": "55",
+          "date": "2026-12-31",
+          "localizedDescription": "Added 16 canonical Apple Music fallback genres so the Search 2-column Browse grid is always populated immediately even if the live /genres request fails or is still loading, upgrading smoothly once storefront genres return.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.23/EclipseClient-unsigned.ipa",
+          "size": 3300649,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.22",
           "buildVersion": "54",
           "date": "2026-12-31",
