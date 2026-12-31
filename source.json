@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.14",
+          "buildVersion": "46",
+          "date": "2026-12-30",
+          "localizedDescription": "Reused formatters and JSON decoders, offloaded remaining disk writes with O(1) LocalMusicStore lookup, fixed pending pins on concurrent offline downloads, neutralized CacheView pickers, added comprehensive XCTest suite (52 tests in CI), pre-commit hook, and AGENTS.md.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.14/EclipseClient-unsigned.ipa",
+          "size": 3079960,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.13",
           "buildVersion": "45",
           "date": "2026-12-30",
