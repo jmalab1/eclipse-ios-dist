@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.31",
+          "buildVersion": "63",
+          "date": "2026-12-31",
+          "localizedDescription": "Added an opt-in Compact Song Rows toggle in Settings > Appearance (32x32 artwork and tighter row spacing across all track lists and Cached) and added a Settings tab directly on the floating bottom menu bar.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.31/EclipseClient-unsigned.ipa",
+          "size": 3371112,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.29",
           "buildVersion": "61",
           "date": "2026-12-31",
