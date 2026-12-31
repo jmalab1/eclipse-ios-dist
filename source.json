@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.35",
+          "buildVersion": "67",
+          "date": "2026-12-31",
+          "localizedDescription": "Added an Explicit (E) badge icon next to explicit song titles across track lists, the mini player, Now Playing, and lyrics header. Also keeps navigation bar items and secondary buttons crisp white instead of tinted accent text.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.35/EclipseClient-unsigned.ipa",
+          "size": 3407537,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.33",
           "buildVersion": "65",
           "date": "2026-12-31",
