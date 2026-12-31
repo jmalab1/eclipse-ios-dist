@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.17",
+          "buildVersion": "49",
+          "date": "2026-12-30",
+          "localizedDescription": "Added dynamic artwork ambient background and Dark/Dynamic toggle, Cyan default accent theme, floating frosted-glass capsule mini player and tab bar, redesigned Library category list with Settings gear, and refreshed full-bleed Now Playing view with white circular play/pause and blurred synced lyrics.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.17/EclipseClient-unsigned.ipa",
+          "size": 3163197,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.16",
           "buildVersion": "48",
           "date": "2026-12-30",
