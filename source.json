@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.20",
+          "buildVersion": "52",
+          "date": "2026-12-31",
+          "localizedDescription": "Moved floating mini player and tab bar into a structural VStack to guarantee zero overlap over lists and detail views, kept all three tabs mounted for instant switching with no swipe transition glitch, and added distinct Artists, Songs, and Albums counts plus pull-to-refresh in Library.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.20/EclipseClient-unsigned.ipa",
+          "size": 3223886,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.19",
           "buildVersion": "51",
           "date": "2026-12-30",
