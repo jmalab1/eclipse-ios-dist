@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.19",
+          "buildVersion": "51",
+          "date": "2026-12-30",
+          "localizedDescription": "Fixed transparent navigation bar so the dynamic ambient background flows seamlessly through headers on every screen, moved floating mini player and tab bar into safeAreaInset to prevent overlap, restored Shuffle/Repeat in Now Playing, and updated Search to a 2-column Browse genre grid.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.19/EclipseClient-unsigned.ipa",
+          "size": 3217396,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.17",
           "buildVersion": "49",
           "date": "2026-12-30",
