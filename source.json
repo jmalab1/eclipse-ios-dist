@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.16",
+          "buildVersion": "48",
+          "date": "2026-12-30",
+          "localizedDescription": "Updated album and playlist Shuffle buttons to toggle shuffle mode in place without interrupting the currently playing song, show an active Shuffling indicator, cancel sequential next-track prefetch when shuffle is enabled, and start shuffled order with the next track.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.16/EclipseClient-unsigned.ipa",
+          "size": 3107461,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.15",
           "buildVersion": "47",
           "date": "2026-12-30",
