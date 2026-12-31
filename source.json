@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.28",
+          "buildVersion": "60",
+          "date": "2026-12-31",
+          "localizedDescription": "Added an animated NowPlayingBars equalizer indicator and accent-colored title highlight whenever the currently playing song appears in any list (Library, Playlists, Albums, Artists, Search, Stations, and Cached).",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.28/EclipseClient-unsigned.ipa",
+          "size": 3347886,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.27",
           "buildVersion": "59",
           "date": "2026-12-31",
