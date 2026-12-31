@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.27",
+          "buildVersion": "59",
+          "date": "2026-12-31",
+          "localizedDescription": "Hidden the floating bottom tab bar while the keyboard is visible so only the mini player lifts smoothly above the keyboard.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.27/EclipseClient-unsigned.ipa",
+          "size": 3333745,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.26",
           "buildVersion": "58",
           "date": "2026-12-31",
