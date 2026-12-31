@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.15",
+          "buildVersion": "47",
+          "date": "2026-12-30",
+          "localizedDescription": "Fixed album track ordering by decoding and sorting by disc/track number (with multi-page support and sorted search fallback), sorted artist albums newest-first by release date, disabled shuffle when playing an album or track row, and preserved album track order in the queue when shuffling.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.15/EclipseClient-unsigned.ipa",
+          "size": 3097737,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.14",
           "buildVersion": "46",
           "date": "2026-12-30",
