@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.33",
+          "buildVersion": "65",
+          "date": "2026-12-31",
+          "localizedDescription": "Restored track artwork on album pages (with proper Compact Mode row insets) and fixed doubled album songs by resolving the official single-edition album tracklist and deduplicating Explicit/Clean catalog search results.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.33/EclipseClient-unsigned.ipa",
+          "size": 3399418,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.32",
           "buildVersion": "64",
           "date": "2026-12-31",
