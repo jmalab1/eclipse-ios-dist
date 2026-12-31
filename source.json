@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.24",
+          "buildVersion": "56",
+          "date": "2026-12-31",
+          "localizedDescription": "Added multi-select bulk editing on the Cached playlist with Select/Done toggle, row checkmarks, Select All/Deselect All, bulk Save to Playlist, and bulk Delete with exact freed storage confirmation.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.24/EclipseClient-unsigned.ipa",
+          "size": 3323003,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.23",
           "buildVersion": "55",
           "date": "2026-12-31",
