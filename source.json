@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.26",
+          "buildVersion": "58",
+          "date": "2026-12-31",
+          "localizedDescription": "Compacted and lowered the floating tab bar and mini player closer to the home indicator, tightened spacing and horizontal margins, and adjusted bottom scroll clearance and the Cached floating bulk action bar offset to match.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.26/EclipseClient-unsigned.ipa",
+          "size": 3331671,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.25",
           "buildVersion": "57",
           "date": "2026-12-31",
