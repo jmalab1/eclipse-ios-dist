@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.22",
+          "buildVersion": "54",
+          "date": "2026-12-31",
+          "localizedDescription": "Fixed end-of-track repeat handling synchronously on MainActor (covering both Repeat All and Repeat One, with EOF restart fallback for HLS/FairPlay streams) and populated Library Artists, Songs, and Albums from deduplicated cloud library items, playlists, Favorites, and downloaded cache.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.22/EclipseClient-unsigned.ipa",
+          "size": 3302334,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.21",
           "buildVersion": "53",
           "date": "2026-12-31",
