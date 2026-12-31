@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.32",
+          "buildVersion": "64",
+          "date": "2026-12-31",
+          "localizedDescription": "Expanded Compact Mode across all list rows (songs, artists, albums, playlists, offline playlists, cache, queue, previously played, and listening stats) while keeping artwork visible at a smaller size with tighter padding and row height.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.32/EclipseClient-unsigned.ipa",
+          "size": 3395410,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.31",
           "buildVersion": "63",
           "date": "2026-12-31",
