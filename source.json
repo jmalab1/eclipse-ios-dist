@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.25",
+          "buildVersion": "57",
+          "date": "2026-12-31",
+          "localizedDescription": "Moved Cached playlist bulk edit actions (Select All/Deselect All, Save, and Delete) into a floating frosted-glass capsule anchored above the mini player and tab bar, with dynamic bottom scroll clearance so every track remains accessible without scrolling back up.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.25/EclipseClient-unsigned.ipa",
+          "size": 3331843,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.24",
           "buildVersion": "56",
           "date": "2026-12-31",
