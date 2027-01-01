@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.36",
+          "buildVersion": "68",
+          "date": "2026-12-31",
+          "localizedDescription": "Shows the Explicit (E) badge in every song view (Home, Apple Music catalog, playlists, cache, and Now Playing) and preserves explicit flags through library, playlist, and cache models.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.36/EclipseClient-unsigned.ipa",
+          "size": 3416911,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.35",
           "buildVersion": "67",
           "date": "2026-12-31",
