@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.37",
+          "buildVersion": "69",
+          "date": "2027-01-01",
+          "localizedDescription": "Fixed Explicit (E) badge placement and propagation: added badges to Home quick-grid song tiles, protected badge layout with fixedSize and layoutPriority, preserved explicit flags when saving to Favorites/playlists/library and mapping station tracks, and backfilled explicit flags in ListeningStatsStore and AudioCacheStore.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.37/EclipseClient-unsigned.ipa",
+          "size": 3418602,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.36",
           "buildVersion": "68",
           "date": "2026-12-31",
