@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.38",
+          "buildVersion": "70",
+          "date": "2027-01-01",
+          "localizedDescription": "Backfill explicit badges for playlists/library/cache and show on explicit albums (0.5.38). Unsigned IPA for SideStore on-device signing; requires iOS 17.0 or later.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.38/EclipseClient-unsigned.ipa",
+          "size": 3449011,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.37",
           "buildVersion": "69",
           "date": "2027-01-01",
