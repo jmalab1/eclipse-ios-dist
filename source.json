@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.41",
+          "buildVersion": "73",
+          "date": "2027-01-02",
+          "localizedDescription": "Auto-refresh stale Home feed and Top Charts after 30 minutes (0.5.41). Unsigned IPA for SideStore on-device signing; requires iOS 17.0 or later.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.41/EclipseClient-unsigned.ipa",
+          "size": 3454030,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.40",
           "buildVersion": "72",
           "date": "2027-01-02",
