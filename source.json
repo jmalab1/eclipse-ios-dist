@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.39",
+          "buildVersion": "71",
+          "date": "2027-01-02",
+          "localizedDescription": "Split PlaylistDetailView sections to resolve Swift type-checker timeout (0.5.39). Unsigned IPA for SideStore on-device signing; requires iOS 17.0 or later.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.39/EclipseClient-unsigned.ipa",
+          "size": 3437917,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.38",
           "buildVersion": "70",
           "date": "2027-01-01",
