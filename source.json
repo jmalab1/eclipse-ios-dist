@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.42",
+          "buildVersion": "74",
+          "date": "2027-01-02",
+          "localizedDescription": "Align Explicit badge to lastTextBaseline after multi-line title ellipsis (0.5.42). Unsigned IPA for SideStore on-device signing; requires iOS 17.0 or later.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.42/EclipseClient-unsigned.ipa",
+          "size": 3454434,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.41",
           "buildVersion": "73",
           "date": "2027-01-02",
