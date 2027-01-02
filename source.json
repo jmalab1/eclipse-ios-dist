@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.5.43",
+          "buildVersion": "75",
+          "date": "2027-01-02",
+          "localizedDescription": "Render Explicit badge inline on wrapped titles without gap (0.5.43). Unsigned IPA for SideStore on-device signing; requires iOS 17.0 or later.",
+          "downloadURL": "https://raw.githubusercontent.com/jmalab1/eclipse-ios-dist/main/releases/v0.5.43/EclipseClient-unsigned.ipa",
+          "size": 3455720,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.42",
           "buildVersion": "74",
           "date": "2027-01-02",
